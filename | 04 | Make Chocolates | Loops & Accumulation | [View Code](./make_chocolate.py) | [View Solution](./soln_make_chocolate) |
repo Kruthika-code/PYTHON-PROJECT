@@ -1,6 +1,0 @@
-Expected	Run		
-make_chocolate(4, 1, 9) → 4	4	OK	
-make_chocolate(7, 1, 13) → -1	-1	OK	
-make_chocolate(7, 2, 13) → 3	3	OK	
-other tests
-OK	
