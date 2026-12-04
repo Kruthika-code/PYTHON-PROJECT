@@ -18,4 +18,4 @@
 | 14 | Not String | String | [View Code](./not_string.py) | [View Solution](./solvn_not_string.py) |
 | 15 | Missing Char | String | [View Code](./missing_char.py) | [View Solution](./solvn_missing_char.py) |
 | 16 | Front Back | String | [View Code](./front_back.py) | [View Solution](./solvn_front_back.py) |
-| 17 | Front 3 | String | [View Code](./front3.py) | [View Solution](./solvn_front3.py) |
+| 17 | Front 3 | String | [View Code](./front3.py) | [View Solution](./solvn_front_back.py) |
