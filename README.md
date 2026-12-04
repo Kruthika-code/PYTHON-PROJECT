@@ -7,3 +7,15 @@
 | 03 | Sum of Numbers from 1 to N | Loops & Accumulation | [View Code](./Sum-of-Numbers-from-1toN.py) | [View Solution](./solvn-Sum-of-Numbers-from-1toN.py) |
 | 04 | Make Chocolates | Loops & Accumulation | [View Code](./make_chocolate.py) | [View Solution](./solvn-make-chocolate.py) |
 | 05 | Without End | String | [View Code](./without-end.py) | [View Solution](./solvn-without-end.py) |
+| 06 | Sleep In | Logic & Booleans | [View Code](./sleep_in.py) | [View Solution](./soln_sleep_in.py) |
+| 07 | Monkey Trouble | Logic & Booleans | [View Code](./Monkey_trouble.py) | [View Solution](./soln_Monkey_trouble.py) |
+| 08 | Sum Double | Conditionals & Math | [View Code](./sum_double.py) | [View Solution](./soln_sum_double.py) |
+| 09 | Diff 21 | Conditionals & Math | [View Code](./diff210.py) | [View Solution](./soln_diff210.py) |
+| 10 | Parrot Trouble | Logic & Conditionals | [View Code](./parrot_trouble.py) | [View Solution](./soln_parrot_trouble.py) |
+| 11 | Makes 10 | Logic & Conditionals | [View Code](./makes10.py) | [View Solution](./soln_make10.py) |
+| 12 | Near Hundred | Conditionals & Math | [View Code](./near_hundred.py) | [View Solution](./soln_near_hundred.py) |
+| 13 | Pos Neg | Logic & Conditionals | [View Code](./pos_neg.py) | [View Solution](./soln_pos_neg.py) |
+| 14 | Not String | String | [View Code](./not_string.py) | [View Solution](./soln_not_string.py) |
+| 15 | Missing Char | String | [View Code](./missing_char.py) | [View Solution](./soln_missing_char.py) |
+| 16 | Front Back | String | [View Code](./front_back.py) | [View Solution](./soln_front_back.py) |
+| 17 | Front 3 | String | [View Code](./front3.py) | [View Solution](./soln_front3.py) |
