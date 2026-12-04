@@ -10,7 +10,7 @@
 | 06 | Sleep In | Logic & Booleans | [View Code](./sleep_in.py) | [View Solution](./solvn_sleep_in.py) |
 | 07 | Monkey Trouble | Logic & Booleans | [View Code](./Monkey_trouble.py) | [View Solution](./solvn_Monkey_trouble.py) |
 | 08 | Sum Double | Conditionals & Math | [View Code](./sum_double.py) | [View Solution](./solvn_sum_double.py) |
-| 09 | Diff 21 | Conditionals & Math | [View Code](./diff210.py) | [View Solution](./solvn_diff210.py) |
+| 09 | Diff 21 | Conditionals & Math | [View Code](./diff21.py) | [View Solution](./solvn_diff21.py) |
 | 10 | Parrot Trouble | Logic & Conditionals | [View Code](./parrot_trouble.py) | [View Solution](./solvn_parrot_trouble.py) |
 | 11 | Makes 10 | Logic & Conditionals | [View Code](./makes10.py) | [View Solution](./solvn_make10.py) |
 | 12 | Near Hundred | Conditionals & Math | [View Code](./near_hundred.py) | [View Solution](./solvn_near_hundred.py) |
