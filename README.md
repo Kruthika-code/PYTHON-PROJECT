@@ -22,4 +22,4 @@
 | 18 | Convert Number to A String | Strings & Conversion | [View Code](Convert_Number_to_a_String.py) | [View Solution](solvn_Convert_Number_to_a_String.py) |
 | 19 | Disemvowel Trolls | Strings | [View Code](Disemvowel_Trolls.py) | [View Solution](solvn_Disemvowel_Trolls.py) |
 | 20 | Reversed Strings | Strings | [View Code](Reversed_Strings.py) | [View Solution](solvn_Reversed_Strings.py) |
-| 21 | Count Vowel | Strings & Loops | [View Code](Count_Vowel.py) | [View Solution](solvn_Count_Vowel.py) |
+| 21 | Count Vowel | Strings & Loops | [View Code](count_vowel.py) | [View Solution](solvn_count_vowel.py) |
