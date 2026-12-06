@@ -19,7 +19,7 @@
 | 15 | Missing Char | String | [View Code](./missing_char.py) | [View Solution](./solvn_missing_char.py) |
 | 16 | Front Back | String | [View Code](./front_back.py) | [View Solution](./solvn_front_back.py) |
 | 17 | Front 3 | String | [View Code](./front3.py) | [View Solution](./solvn_front_back.py) |
-| 18 | Convert Number to A String | Strings & Conversion | [View Code](Convert_Number_to_A_String.py) | [View Solution](solvn_Convert_Number_to_A_String.py) |
+| 18 | Convert Number to A String | Strings & Conversion | [View Code](Convert_Number_to_a_String.py) | [View Solution](solvn_Convert_Number_to_a_String.py) |
 | 19 | Disemvowel Trolls | Strings | [View Code](Disemvowel_Trolls.py) | [View Solution](solvn_Disemvowel_Trolls.py) |
 | 20 | Reversed Strings | Strings | [View Code](Reversed_Strings.py) | [View Solution](solvn_Reversed_Strings.py) |
 | 21 | Count Vowel | Strings & Loops | [View Code](Count_Vowel.py) | [View Solution](solvn_Count_Vowel.py) |
