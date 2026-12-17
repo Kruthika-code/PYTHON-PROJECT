@@ -23,3 +23,6 @@
 | 19 | Disemvowel Trolls | Strings | [View Code](Disemvowel_Trolls.py) | [View Solution](solvn_Disemvowel_Trolls.py) |
 | 20 | Reversed Strings | Strings | [View Code](Reversed_Strings.py) | [View Solution](solvn_Reversed_Strings.py) |
 | 21 | Count Vowel | Strings & Loops | [View Code](count_vowel.py) | [View Solution](solvn_count_vowel.py) |
+| 22 | Additive Inverse Converter | Math & Functions | [View Code](./Additive_Inverse_Converter.py) | [View Solution](./solvn_Additive_Inverse_Converter.py) |
+| 23 | Smart Expense Splitter | Algorithms, Dicts & Sorting | [View Code](./Smart_Expense_Splitter.py) | [View Solution](./solvn_Smart_Expense_Splitter.py) |
+| 24 | LRU Cache Engine | OOP, OrderedDict & Data Structures | [View Code](./LRU_Cache_Engine.py) | [View Solution](./solvn_LRU_Cache_Engine.py) |
