@@ -26,3 +26,4 @@
 | 22 | Additive Inverse Converter | Math & Functions | [View Code](./Additive_Inverse_Converter.py) | [View Solution](./solvn_Additive_Inverse_Converter.py) |
 | 23 | Smart Expense Splitter | Algorithms, Dicts & Sorting | [View Code](./Smart_Expense_Splitter.py) | [View Solution](./solvn_Smart_Expense_Splitter.py) |
 | 24 | LRU Cache Engine | OOP, OrderedDict & Data Structures | [View Code](./LRU_Cache_Engine.py) | [View Solution](./solvn_LRU_Cache_Engine.py) |
+| 25 | Expression Evaluator Engine | Stacks, Parsing & Algorithms | [View Code](./Expression_Evaluator_Engine.py) | [View Solution](./solvn_Expression_Evaluator_Engine.py) |
